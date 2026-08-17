@@ -1,0 +1,23 @@
+{
+  "files": [
+    "actions.h",
+    "fonts.h",
+    "images.c",
+    "images.h",
+    "screens.c",
+    "screens.h",
+    "structs.h",
+    "styles.c",
+    "styles.h",
+    "ui.c",
+    "ui.h",
+    "ui_font_icon_14.c",
+    "ui_font_icon_24.c",
+    "ui_font_norm_12.c",
+    "ui_font_robotmono_12.c",
+    "ui_font_robotomono_14.c",
+    "ui_font_robotomono_bold_24.c",
+    "ui_image_rotator.c",
+    "vars.h"
+  ]
+}
